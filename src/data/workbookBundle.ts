@@ -14,8 +14,8 @@ export const WORKBOOK_META = {
   edition: 'Professor’s Audited Edition (3-Pass Chemistry & Math Verification)',
   textbookRef: 'Adapted from Janice Gorzynski Smith, Organic Chemistry & Prof. Chan-Jin Kim Lecture Series',
   fontSpec: 'Arial (A4 Print Standard — 1 Dedicated Page per Free-Response Problem)',
-  workbookPdfUrl: '/downloads/Organic_Chemistry_Workbook_Ch12_SpecABC_Ch13.pdf',
-  answerKeyPdfUrl: '/downloads/Organic_Chemistry_AnswerKey_Ch12_SpecABC_Ch13.pdf',
+  workbookPdfUrl: './downloads/Organic_Chemistry_Workbook_Ch12_SpecABC_Ch13.pdf',
+  answerKeyPdfUrl: './downloads/Organic_Chemistry_AnswerKey_Ch12_SpecABC_Ch13.pdf',
   workbookPdfFilename: 'Organic_Chemistry_Workbook_Ch12_SpecABC_Ch13.pdf',
   answerKeyPdfFilename: 'Organic_Chemistry_AnswerKey_Ch12_SpecABC_Ch13.pdf',
 };

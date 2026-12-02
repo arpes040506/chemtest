@@ -276,7 +276,7 @@ const WorkbookHub: React.FC = () => {
               {/* Print Preview & Audit Log utility links */}
               <div className="flex flex-wrap items-center justify-start sm:justify-end gap-x-4 gap-y-1.5 text-xs text-stone-600">
                 <a
-                  href="/?print=workbook"
+                  href="?print=workbook"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 font-semibold text-[#1E3A5F] hover:underline whitespace-nowrap"
@@ -285,7 +285,7 @@ const WorkbookHub: React.FC = () => {
                   Preview Workbook Sheet
                 </a>
                 <a
-                  href="/?print=answers"
+                  href="?print=answers"
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 font-semibold text-[#991B1B] hover:underline whitespace-nowrap"
