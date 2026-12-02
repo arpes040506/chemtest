@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-arial: Arial, 'Liberation Sans', 'Helvetica Neue', Helvetica, sans-serif;
+  }
+
+  html,
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  li,
+  td,
+  th,
+  button,
+  input,
+  select,
+  textarea,
+  svg text {
+    font-family: var(--font-arial) !important;
+  }
+
+  body {
+    font-variant-numeric: tabular-nums;
+    color: #18181b;
+    background-color: #fafaf7;
+  }
+
+  .font-mono-chem {
+    font-family: var(--font-arial) !important;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Publication-grade A4 print styling for Playwright PDF rendering */
+@page {
+  size: A4 portrait;
+  margin: 18mm 16mm 18mm 16mm;
+}
+
+@page :first {
+  margin: 0mm;
+}
+
+.print-doc {
+  background: #ffffff;
+  color: #111827;
+  font-family: Arial, 'Liberation Sans', Helvetica, sans-serif;
+  font-size: 10pt;
+  line-height: 1.55;
+}
+
+.print-cover {
+  page-break-after: always;
+  break-after: page;
+  height: 296mm;
+  max-height: 296mm;
+  overflow: hidden;
+  width: 210mm;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.print-page-break {
+  page-break-before: always;
+  break-before: page;
+}
+
+.print-avoid-break {
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* Strict 1-question-per-page layout for Free-Response / Essay questions in the Workbook PDF */
+.print-essay-page {
+  page-break-before: always;
+  break-before: page;
+  height: 256mm;
+  max-height: 256mm;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+
+.essay-workspace {
+  flex: 1 1 auto;
+  min-height: 95mm;
+  margin-top: 6mm;
+  border: 0.75pt solid #d4d4d8;
+  border-radius: 4pt;
+  background-image: radial-gradient(#d4d4d8 0.7pt, transparent 0.7pt);
+  background-size: 6mm 6mm;
+  padding: 5mm;
+}
+
+/* Generous breathing space between problems */
+.print-question-block {
+  page-break-inside: avoid;
+  break-inside: avoid;
+  margin-bottom: 11mm;
+  padding-bottom: 5mm;
+  border-bottom: 0.5pt dashed #e4e4e7;
+}
+
+.print-answer-block {
+  page-break-inside: avoid;
+  break-inside: avoid;
+  margin-bottom: 7mm;
+  padding-bottom: 4mm;
+  border-bottom: 0.5pt solid #e4e4e7;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Organic Chemistry Workbook & Verified Answer Key (Ch. 12, Spectroscopy A–C, Ch. 13)",
+  "description": "University-level Organic Chemistry workbook and 3-pass verified answer key PDFs covering Chapter 12, Spectroscopy A–C, Chapter 13, and two full-length Practice Exams (40 MC + 8 Free-Response each), typeset in Arial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
